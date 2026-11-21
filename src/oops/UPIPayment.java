@@ -1,11 +1,18 @@
 package oops;
 
-class PaymentProcessor
+class UPIPayment implements Payment
 {
+    @Override
+    public void pay()
+    {
+        System.out.println("UPI payment");
+    }
+
+
     private String cardNumber;
     private double amount;
 
-    public PaymentProcessor(String cardNumber, double amount)
+    public UPIPayment(String cardNumber, double amount)
     {
         this.cardNumber = maskCardNumber(cardNumber);
         this.amount = amount;

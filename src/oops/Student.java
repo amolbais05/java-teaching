@@ -2,10 +2,16 @@ package oops;
 
 public class Student
 {
+    // instance (object) variable
     public String name;
-    public int rollNumber;
+    public final int rollNumber;
     public double marks;
     public String city;
+
+    // static variable -- class level
+    public static String college = "ABC College";
+
+
 
     public Student(String name,  int rollNumber, double marks, String city)
     {
@@ -31,10 +37,6 @@ public class Student
 
     public String getName() {
         return name;
-    }
-
-    public void setRollNumber(int rollNumber) {
-        this.rollNumber = rollNumber;
     }
 
     public int getRollNumber() {

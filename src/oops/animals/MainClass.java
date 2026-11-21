@@ -11,6 +11,8 @@ public class MainClass {
 		animal = new Dog("Moti");
 		animal.sound();
 
+		System.out.println(animal.age); // default member
+
 		animal = new Cat();
 		animal.sound();
 

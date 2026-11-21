@@ -1,36 +1,32 @@
 package oops.animals;
 
 
-abstract class Animal {
+abstract public class Animal {
 
+	protected String testName;
 	private String name;
 
-	public Animal(String name)
-	{
-		this.name=name;
-	}
+	int age;
 
-	public Animal()
-	{
-
-	}
 
 	public void eat(int quantity, String food)
 	{
-
 		System.out.println("Animal is eating "+ food +" of "+ quantity);
 	}
 
 	public void walk()
 	{
-
 		System.out.println("Now i am Walking");
 	}
 
 	public void run()
 	{
-
 		System.out.println("Now i am Running");
+	}
+
+	protected String getSpecies()
+	{
+		return "default species";
 	}
 
 	public void sleep()
@@ -38,6 +34,7 @@ abstract class Animal {
 		System.out.println("Zzzz");
 	}
 
-	abstract public void sound();
+	 abstract public void sound();
+
 
 }

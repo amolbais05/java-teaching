@@ -36,7 +36,7 @@ public class ObjectArray
             // operation
         }*/
 
-        //Student studentWithMaxMarks = getMaxMarkStudent(students);
+        Student studentWithMaxMarks = getMaxMarkStudent(students);
 
         /*Student studentWithMaxMarks = getMaxMarkStudentEnhanceForLoop(students);
         studentWithMaxMarks.display();*/
