@@ -12,6 +12,8 @@ public class ArrayMain
         colors[1] = 102;
 
 
+
+
         marks[2] = 99;
        // System.out.println("new mark3: " + marks[2]);
 
@@ -34,4 +36,6 @@ public class ArrayMain
         System.out.println(average);
 
     }
+    // binary search
+
 }
