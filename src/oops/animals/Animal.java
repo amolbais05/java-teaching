@@ -29,7 +29,7 @@ abstract public class Animal {
 		return "default species";
 	}
 
-	public void sleep()
+	public final void sleep()
 	{
 		System.out.println("Zzzz");
 	}

@@ -1,5 +1,7 @@
 package oops;
 
+import exceptions.InsufficientBalanceException;
+
 public class BankAccount
 {
     private String accountHolderName;
@@ -18,11 +20,11 @@ public class BankAccount
             throw new IllegalArgumentException("Amount must be greater than 0.");
         }
 
-        if  (amount > balance)
+      /*  if  (amount > balance)
         {
-            throw new IllegalArgumentException("Insufficient balance.");
+            throw new Throwable("Insufficient balance.");
         }
-
+*/
         balance = balance - amount;
     }
 

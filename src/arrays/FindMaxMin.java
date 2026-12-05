@@ -1,5 +1,8 @@
 package arrays;
 
+import java.lang.Math;
+import java.util.Scanner;
+
 public class FindMaxMin
 {
     public static void main(String[] args)
@@ -26,6 +29,7 @@ public class FindMaxMin
         }
         System.out.println("Maximum number is " + maxNumber);
         System.out.println("Maximum number is " + minNumber);
+
 
     }
 }
