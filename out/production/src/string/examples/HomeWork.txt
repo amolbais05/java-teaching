@@ -1,0 +1,9 @@
+1. Count Vowels in String
+2. Build sentence using string builder
+3. Perform below operations
+        Print its length.
+        Print the character at index 5.
+        Convert it to uppercase.
+        Check whether it contains "Java".
+        Extract "Programming" using substring.
+4. Generate sql query from string builder
