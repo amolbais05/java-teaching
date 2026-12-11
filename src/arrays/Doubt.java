@@ -9,7 +9,7 @@ public class Doubt
             System.out.print(args[i] + "");
 
         }
-        System.out.print(args[i] + " ");
+       // System.out.print(args[i] + " ");
         System.exit(0);
     }
 }

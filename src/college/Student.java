@@ -1,11 +1,12 @@
 package college;
 
+import java.util.List;
+
 public class Student
 {
     String studentName;
     int rollNo;
-    Course course;
-
+    List<Course> courses;
 
     void attendExam(String course)
     {

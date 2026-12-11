@@ -20,5 +20,8 @@ public class CollegeManagement
 
         student.attendExam("CSE");
 
+        ClassRoom classRoom = new ClassRoom();
+        classRoom.getStudents();
+
     }
 }
