@@ -7,7 +7,7 @@ public class MapDemo
 {
     public static void main(String[] args)
     {
-        HashMap students = new HashMap();
+        HashMap<Integer, String> students = new HashMap<>();
 
         // add
         students.put(101, "Ram");
@@ -33,11 +33,11 @@ public class MapDemo
         System.out.println(students.size());
 
         // containsKey and containsValue
-        System.out.println("Key 106 : "+ students.containsKey(106));
-        System.out.println("Key 104 : "+ students.containsKey(104));
+        System.out.println("Key 106 : " + students.containsKey(106));
+        System.out.println("Key 104 : " + students.containsKey(104));
 
-        System.out.println("Contain Ram : "+ students.containsValue("Ram"));
-        System.out.println("Contain randomValue : "+ students.containsValue("randomValue"));
+        System.out.println("Contain Ram : " + students.containsValue("Ram"));
+        System.out.println("Contain randomValue : " + students.containsValue("randomValue"));
 
         // print values
         System.out.println(students.keySet()); // returns keys
@@ -45,16 +45,18 @@ public class MapDemo
         System.out.println(students);
 
         // iterate HashMap
-        for (Object rollNum : students.keySet())
+        for (Integer rollNum : students.keySet())
         {
             System.out.println(
                 rollNum + " : " + students.get(rollNum)
             );
         }
 
-       /* for (Map.Entry entry : students.entrySet()) // TODO
+        for (Map.Entry<Integer, String> entry : students.entrySet())
         {
-
-        }*/
+            Integer key = entry.getKey();
+            String value = entry.getValue();
+            System.out.println(key + " :: " + value);
+        }
     }
 }

@@ -1,12 +1,13 @@
 package collecttion.demo;
 
+import java.util.Map;
 import java.util.TreeMap;
 
 public class TreeMapDemo
 {
     public static void main(String[] args)
     {
-        TreeMap students = new TreeMap();
+        TreeMap<Integer, String> students = new TreeMap<>();
 
         // add
         students.put(101, "Ram");
@@ -51,9 +52,11 @@ public class TreeMapDemo
             );
         }
 
-       /* for (Map.Entry entry : students.entrySet()) // TODO
+        for (Map.Entry<Integer, String> entry : students.entrySet())
         {
-
-        }*/
+            // some operation
+            Integer key = entry.getKey();
+            String value = entry.getValue();
+        }
     }
 }

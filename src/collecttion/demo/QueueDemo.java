@@ -7,12 +7,12 @@ public class QueueDemo
 {
     public static void main(String[] args)
     {
-        Queue queue = new LinkedList();
+        Queue<Float> queue = new LinkedList<>();
 
-        queue.add(1);
-        queue.offer(2);
-        queue.offer(3);
-        queue.add(4);
+        queue.add(1.0f);
+        queue.offer(2.0f);
+        queue.offer(3.0f);
+        queue.add(4.0f);
 
         System.out.println(queue);
 

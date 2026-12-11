@@ -5,7 +5,7 @@ import java.util.List;
 
 public class LinkedListDemo {
     public static void main(String[] args) {
-        LinkedList animals = new LinkedList();
+        LinkedList<String> animals = new LinkedList<>();
 
         animals.add("Dog");
         animals.add("Cat");

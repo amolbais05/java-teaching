@@ -14,6 +14,7 @@ public class ArrayLIstDemo {
         marks.add(20);
         marks.add(60);
         marks.add(70);
+        marks.add("fail");
 
 
         marks.remove(4);

@@ -6,15 +6,15 @@ public class StackDemo
 {
     public static void main(String[] args)
     {
-        Stack myStack = new Stack();
+        Stack<Double> myStack = new Stack<Double>();
 
-        myStack.push(10);
-        myStack.push(30);
-        myStack.push(50);
-        myStack.push(60);
-        myStack.push(10);
-        myStack.push(30);
-        myStack.push(40);
+        myStack.push(10.0);
+        myStack.push(30.0);
+        myStack.push(50.55);
+        myStack.push(60.45);
+        myStack.push(10.10);
+        myStack.push(30.20);
+        myStack.push(40.10);
 
         System.out.println("Size :  " + myStack.size());
         System.out.println("Capacity : " + myStack.capacity());
@@ -29,9 +29,9 @@ public class StackDemo
         System.out.println(myStack.search(40));
 
         // loop
-        for (Object i : myStack) // TODO
+        for (Double item : myStack)
         {
-            System.out.println(i);
+            System.out.println(item);
         }
 
     }
