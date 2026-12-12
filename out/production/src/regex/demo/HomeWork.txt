@@ -1,0 +1,23 @@
+Q1. Match a string containing exactly 5 digits.
+Hint: Use a digit shortcut and an exact quantifier.
+
+Q2. Check whether a string contains only lowercase letters.
+Hint: Use a character class and whole-input matching.
+
+Q3. Find all numbers in: "My marks are 85 and 92".
+Hint: Use Matcher.find() in a while loop.
+
+Q4. Check whether a password has at least 8 characters.
+Hint: A simple length-only pattern is sufficient here. AND also try using regex.
+
+Q5. Remove all spaces from a string.
+Hint: No Hint :-).
+
+Q6. Check whether a string starts with Java.
+Hint: Try with regex and with inbuilt methods.
+
+7. Match either cat or dog.
+Hint: No Hint :-).
+
+Q8. Validate an Indian mobile number using the basic format taught in class.
+Hint: First digit 6?9, followed by nine digits.

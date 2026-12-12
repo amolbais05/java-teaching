@@ -1,0 +1,37 @@
++------------+-----------------------------------------------+
+| Expression | Meaning                                       |
++------------+-----------------------------------------------+
+| abc        | Exact sequence abc                            |
+| [abc]      | a, b or c                                     |
+| [^abc]     | Anything except a, b or c                     |
+| [a-z]      | Lowercase letters                             |
+| [A-Z]      | Uppercase letters                             |
+| [0-9]      | Digits                                        |
+| \d         | Digit                                         |
+| \D         | Non-digit                                     |
+| \w         | Word character                                |
+| \W         | Non-word character                            |
+| \s         | Whitespace                                    |
+| .          | Any character except line terminators by default |
+| *          | Zero or more                                  |
+| +          | One or more                                   |
+| ?          | Zero or one                                   |
+| {5}        | Exactly five                                  |
+| {2,5}      | Between two and five                          |
+| ^          | Beginning                                     |
+| $          | End                                           |
+| ()         | Group                                         |
+| |          | OR                                            |
++------------+-----------------------------------------------+
+
+Some methods from String class.
+
+matches(String regex): Checks whether the entire string matches the given regular expression.
+
+split(String regex): Splits the string around matches of the given regular expression and returns a String[].
+
+split(String regex, int limit): Splits the string around matches of the regular expression up to the specified limit.
+
+replaceFirst(String regex, String replacement): Replaces the first substring that matches the regular expression.
+
+replaceAll(String regex, String replacement): Replaces every substring that matches the regular expression.
