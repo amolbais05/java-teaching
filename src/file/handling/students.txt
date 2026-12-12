@@ -1,0 +1,15 @@
+Welcome to Java File Handling!
+Line 2: Testing numbers 10, 20, 30
+Line 3: Special characters @#$%&*
+Line 4: Empty line below this one
+
+Line 6: Java reads files using character streams and byte streams.
+Line 7: FileReader is meant for reading streams of characters.
+Line 8:    This line has leading and trailing spaces.
+Line 9: UserData | 101 | Alice | alice@example.com | Active
+Line 10: UserData | 102 | Bob | bob@example.com | Inactive
+Line 11: UserData | 103 | Charlie | charlie@example.com | Active
+Line 12: Punctuation test: "Hello, world!" she said; it's working.
+Line 13: Numbers to sum: 5 15 25 35 45
+Line 14: Unicode symbols: © ® ? ? £ ¥
+Line 15: End of the expanded sample file.
