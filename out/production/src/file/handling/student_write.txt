@@ -1,0 +1,38 @@
+Name : Rahul
+Age : 25
+Hobby : Playing
+Add : India
+Name : Rahul
+Age : 25
+Hobby : Playing
+Add : India
+Name : Sima
+Age : 30
+Hobby : Cooking
+Add : UKName : Rahul
+Age : 25
+Hobby : Playing
+Add : India
+Name : Sima
+Age : 30
+Hobby : Cooking
+Add : UKName : Rahul
+Age : 25
+Hobby : Playing
+Add : India
+Name : Sima
+Age : 30
+Hobby : Cooking
+Add : UK
+=====================
+
+Name : Rahul
+Age : 25
+Hobby : Playing
+Add : India
+Name : Sima
+Age : 30
+Hobby : Cooking
+Add : UK
+=====================
+
