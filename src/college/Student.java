@@ -1,8 +1,9 @@
 package college;
 
+import java.io.Serializable;
 import java.util.List;
 
-public class Student
+public class Student implements Serializable
 {
     String studentName;
     int rollNo;

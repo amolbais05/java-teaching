@@ -1,11 +1,13 @@
 package oops;
 
-public class Student
+import java.io.Serializable;
+
+public class Student implements Serializable
 {
     // instance (object) variable
     public String name;
     public final int rollNumber;
-    public double marks;
+    public transient double marks;
     public String city;
 
     // static variable -- class level
@@ -48,5 +50,6 @@ public class Student
         System.out.println("Name: " + name);
         System.out.println("Roll Number: " + rollNumber);
         System.out.println("Marks: " + marks);
+        System.out.println("City: " + city);
     }
 }
