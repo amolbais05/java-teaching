@@ -1,7 +1,5 @@
 package oops;
 
-import exceptions.InsufficientBalanceException;
-
 public class BankAccount
 {
     private String accountHolderName;
@@ -13,19 +11,35 @@ public class BankAccount
         this.balance = 0;
     }
 
-    public void withdraw(double amount)
+    public synchronized void withdraw(double amount)
     {
         if (amount <= 0)
         {
             throw new IllegalArgumentException("Amount must be greater than 0.");
         }
 
-      /*  if  (amount > balance)
+        if  (balance >= amount)
         {
-            throw new Throwable("Insufficient balance.");
+            System.out.println(Thread.currentThread().getName() + " is withdrawing "+ amount);
+
+            try
+            {
+                Thread.sleep(2000);
+            }
+            catch (InterruptedException e)
+            {
+                Thread.currentThread().interrupt();
+                return;
+            }
+            balance = balance - amount;
+            System.out.println("Remaining balance for " + Thread.currentThread().getName() + " : "+balance);
         }
-*/
-        balance = balance - amount;
+        else
+        {
+            System.out.println("Insuffiecient balance "+ Thread.currentThread().getName());
+        }
+
+
     }
 
     public void deposit(double amount)
@@ -47,6 +61,11 @@ public class BankAccount
     public String getAccountHolderName()
     {
         return accountHolderName;
+    }
+
+    public void setBalance(double balance)
+    {
+        this.balance = balance;
     }
 
 
