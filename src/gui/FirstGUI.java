@@ -15,7 +15,8 @@ public class FirstGUI
         JButton button = new JButton("Click me");
 
         frame.add(label);
-        //frame.add(button);
+        frame.add(button);
+        button.addMouseListener(new MyMouseActionListener());
 
         frame.setSize(500, 500);
         frame.setDefaultCloseOperation(JFrame.EXIT_ON_CLOSE);
